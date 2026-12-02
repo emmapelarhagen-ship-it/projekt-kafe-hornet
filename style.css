@@ -19,35 +19,79 @@ camelCase backgroundColor
 
 */
 
-* {box-sizing: border-box;
-    
+* {
+  box-sizing: border-box;
 }
 
 body {
   background-color: #fbf7f2;
   color: #2b2118;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, helvetica, arial, sanseriff;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif,
+    helvetica,
+    arial,
+    sanseriff;
   line-height: 1.6;
 
-     max-width: 1100px;
-     margin: 0 auto;
-     padding: 0 24px;
+  margin: 0;
+}
 
-     header {
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 8px;
   justify-content: space-between;
   align-items: center;
   padding: 16px 24px;
-  color: #2B2118;
-  background-color: #FBF7F2 ;
-}
-  
-nav {
-  display: flex;
-  gap: 8px;
+  color: #2b2118;
+  background-color: #fbf7f2;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
+.menu-button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  color: #1d3a52;
+  background-color: #ffffff;
+  border: 0;
+  border-radius: 4px;
+}
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+.open {
+  display: block;
+}
 
 h1,
 h2 {
@@ -55,158 +99,158 @@ h2 {
 }
 
 a {
-
-    color: #B5502B 
+  color: #b5502b;
 }
 a:hover {
-    color:#8F3E20
+  color: #8f3e20;
 }
 
-    .innehall {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-}
-n
+.innehall {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
 }
 
 .meny {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-}   
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
 .text {
-    flex: 1;
+  flex: 1;
 }
 
 img {
   width: 100%;
-   height: auto;
-
+  height: auto;
 }
 
 .card section {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  background-color: #E6DCCF;
-    border: 1px solid #E6DCCF;
-    border-radius: 12px;
-    margin: 24px 0 
-  
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: #e6dccf;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  margin: 24px 0;
 }
 
 .price {
-    color: #B5502B;
- font-weight: bold;
+  color: #b5502b;
+  font-weight: bold;
 }
 
 .öppets {
- display: flex;
- gap: 20px;
-    width: 100%;
+  display: flex;
+  gap: 20px;
+  width: 100%;
 }
 
 .öppet {
   flex: 1;
   background-color: #ffffff;
-  border: 1px solid #E6DCCF;
+  border: 1px solid #e6dccf;
   border-radius: 12px;
   padding: 8px 24px;
 }
 
-
-
 .heros {
-    display: flex;
-    gap: 16px;
-    margin: 16px 0;
+  display: flex;
+  gap: 16px;
+  margin: 16px 0;
 }
 
-.hero{ 
-flex: 1;
-justify-content: space-around
+.hero {
+  flex: 1;
+  justify-content: space-around;
 }
-   
+
 .favorites {
   display: flex;
-   gap: 20px;
-  
+  gap: 20px;
 }
 
 .favorite {
   display: flex;
   flex-direction: column;
-     margin: 24px 0;
-     background-color: #ffffff;
-    border: 1px solid #E6DCCF;
-    border-radius: 12px;
-    padding: 20px;
+  margin: 24px 0;
+  background-color: #ffffff;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  padding: 20px;
 }
-   
-
-
 
 .favorite img {
   width: 100%;
   height: 150px;
-   object-fit: cover;
+  object-fit: cover;
 }
-
-
 
 .knapp {
-    display: inline-block;
-    background-color: #B5502B ;
-    color: white;
-    padding: 12px 24px;
-    text-decoration: none;
-    border-radius: 8px;
-    font-size: 16px;
-
+  display: inline-block;
+  background-color: #b5502b;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
 }
-
 
 .knapp:hover {
-    background-color: #beb9b9;
-    color: white
+  background-color: #beb9b9;
+  color: white;
 }
-
-
 
 .hero-texts {
-    display: flex;
-    gap: 16px;
-    margin: 16px 0;
+  display: flex;
+  gap: 16px;
+  margin: 16px 0;
 }
 
-.hero-texts{
-   display: flex;
-    flex: 1;
-    padding: 12px 24px;
+.hero-texts {
+  display: flex;
+  flex: 1;
+  padding: 12px 24px;
 }
-
-
 
 footer {
-      display: flex;
-      width: 100%
-    justify-content: flex-start;
-    gap: 80px;
-    margin: 24px 0 0;
-    padding: 16px 24px;
-    color: #2B2118;
-    background-color: #F1E8DC;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 24px 0 0;
+  padding: 16px 24px;
+  color: #2b2118;
+  background-color: #f1e8dc;
+  width: 100%;
 }
 
-footer section {
-    flex: 0 0 auto;
+footer div {
+  flex: 0 1 300px;
 }
-
-
 footer p {
-    margin: 6px 0;
-    line-height: 1.4;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+@media (min-width: 700px) {
+  header,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav a {
+    display: inline-block;
+  }
 }

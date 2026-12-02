@@ -1,9 +1,12 @@
-console.log=("kedjan funkar!!)
+// Menyknappen: visar och döljer menyn i mobilen
 
-    //Steg1: hitta knappen 
-    const knapp = document.querySelector(".knapp");
- 
-    //Steg ": Lyssna på klick
-    knapp.addEventListener("click", function () {
-        console.log("knappen klickar")
-    });
+// Menyknappen: visar och döljer menyn i mobilen
+const menuButton = document.querySelector(".menu-button");
+const nav = document.querySelector("nav");
+
+menuButton.addEventListener("click", function () {
+  nav.classList.toggle("open");
+
+  const isOpen = nav.classList.contains("open");
+  menuButton.setAttribute("aria-expanded", isOpen);
+});

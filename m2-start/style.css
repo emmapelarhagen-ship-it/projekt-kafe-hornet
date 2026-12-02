@@ -1,0 +1,42 @@
+/* Brädspelsklubben Tärningen: färger och typsnitt */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color: #2b2d42;
+  background-color: #fff8ec;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  color: #b5502b;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  font-weight: bold;
+  color: #1d5c63;
+}
+
+a:hover {
+  color: #b5502b;
+  text-decoration: none;
+}
+
+/* Klassen som JavaScript sätter på och tar bort */
+.hidden {
+  display: none;
+}
