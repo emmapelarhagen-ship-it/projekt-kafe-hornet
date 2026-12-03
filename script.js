@@ -10,3 +10,19 @@ menuButton.addEventListener("click", function () {
   const isOpen = nav.classList.contains("open");
   menuButton.setAttribute("aria-expanded", isOpen);
 });
+
+const name = document.querySelector("#name");
+const nameError = document.querySelector("#name-error");
+
+//Formulär
+const form = document.querySelector("#booking-form");
+form.addEventListener("submit", function () {
+  //Den här koden körs när fomriläret postas (submittas)
+
+  event.preventDefault(); // Förhindrar att sidan laddas om
+
+  if(name.value.trim() === "") {
+    nameError.classList.remove("hidden");
+    nameError.classList.add("hidden");
+  console.log("Formuläret har skickats in!");
+});

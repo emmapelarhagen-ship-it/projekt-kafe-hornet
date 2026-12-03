@@ -1,0 +1,126 @@
+/* Fotoklubben Bländaren
+   Paletten:
+   #222831 nästan svart (text)
+   #eef1f4 ljusgrå (sidans bakgrund)
+   #1f4e79 mörkblå (länkar och knappar)
+   #163a5c djupblå (knapp under muspekaren)
+   #c9d1da grå (kanter)
+   #ffffff vit (kort och fält) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color: #222831;
+  background-color: #eef1f4;
+}
+
+header,
+main,
+footer {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+a {
+  color: #1f4e79;
+}
+
+nav a {
+  margin-right: 16px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  margin-bottom: 16px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border: 1px solid #c9d1da;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  background-color: #1f4e79;
+  border: 0;
+  border-radius: 6px;
+}
+
+.button:hover {
+  background-color: #163a5c;
+}
+
+.button-light {
+  color: #1f4e79;
+  background-color: #ffffff;
+  border: 2px solid #1f4e79;
+}
+
+.button-light:hover {
+  color: #ffffff;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  border: 1px solid #c9d1da;
+  border-radius: 4px;
+}
+
+form {
+  max-width: 36rem;
+  padding: 8px 24px;
+  background-color: #ffffff;
+  border: 1px solid #c9d1da;
+  border-radius: 8px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.error-message {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.confirmation {
+  max-width: 36rem;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border: 2px solid #1f4e79;
+  border-radius: 8px;
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recept: Pannkakor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Pannkakor</h1>
+      <p>
+        Tunna pannkakor som räcker till alla. Skriv hur många ni är, så räknar
+        sidan ut hur mycket du behöver.
+      </p>
+      <img src="pancakes.jpg" alt="En hög pannkakor med sylt och blåbär" />
+      <section class="ingredients">
+        <h2>Ingredienser</h2>
+        <p>Räkna med 1 dl vetemjöl, 2 dl mjölk och 1 ägg per person.</p>
+        <p>
+          <label for="adults">Vuxna</label>
+          <input type="number" id="adults" value="2" />
+        </p>
+        <p>
+          <label for="children">Barn</label>
+          <input type="number" id="children" value="2" />
+        </p>
+        <p><button class="recalc-button">Räkna om</button></p> 
+        <p id="amounts">
+          Till 4 personer: 4 dl vetemjöl, 8 dl mjölk och 4 ägg.
+        </p>
+        <p>Och så en nypa salt, och smör till stekpannan.</p>
+      </section>
+      <section>
+        <h2>Gör så här</h2>
+        <ol>
+          <li>Vispa mjölet med hälften av mjölken till en slät smet.</li>
+          <li>Vispa i resten av mjölken, äggen och saltet.</li>
+          <li>Låt smeten vila i <strong>minst tio minuter</strong>.</li>
+          <li>Smält lite smör i pannan och häll i ett tunt lager smet.</li>
+          <li>Vänd pannkakan när undersidan är gyllenbrun.</li>
+        </ol>
+      </section>
+      <p>Servera med sylt. De smakar <em>allra</em> bäst nygräddade.</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+/* Pannkakor: lådan */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  color: #3a2e2a;
+  background-color: #f3e9dc;
+}
+
+main {
+  max-width: 40rem;
+  margin: 32px auto;
+  padding: 24px 32px;
+  background-color: #ffffff;
+}
+
+h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.ingredients {
+  margin: 24px 0;
+  padding: 8px 24px;
+  background-color: #fff1c9;
+  border: 2px solid #d9a441;
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input {
+  width: 6rem;
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #d9a441;
+  border-radius: 4px;
+}
+
+.recalc-button {
+  padding: 8px 16px;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  color: #ffffff;
+  background-color: #8a4b1f;
+  border: 0;
+  border-radius: 6px;
+}
