@@ -1,92 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
-<head>
-    <meta charset="UTF-8">
-    <meta name="Boka bord"">
-    <title>Boka bord</title>
-     <link rel="stylesheet" href="style.css"/>
-</head>
-<body>
-    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-    </header>
-    <nav>
-<ul>
-    <li>
+  <body>
+    <header>
+      <h1>Kafé Hörnet</h1>
+      <button class="menu-button" aria-expanded="false">Meny</button>
+      <nav>
         <a href="index.html">Start</a>
-    </li>
-    <li>
         <a href="meny.html">Meny</a>
-    </li>    
-    <li>
         <a href="bokabord.html">Boka bord</a>
-    </li>
-</ul>
+      </nav>
+    </header>
 
-    </nav></na>
+
     <main>
-    <h1>Kafé Hörnet</h1>
-
+   
   <h2>Boka bord</h2>
-
   <p>Fyll i formuläret så bekräftar vi via e-post inom en timme under öppettid. Sällskap över 8 personer: ring oss.</p>
 
 <form id="booking-form"novalidate> 
-
-<div> 
+<p> 
 <label for="name">Namn</label>
 <input type="text" id="name" required/>
-<p class=""error-message hidden" id=""name-error">Skriv ditt namn </p>
-</div>
-<div> 
+<p class="error-message hidden" id="name-error">Skriv ditt namn </p>
+<p> 
 <label for="E-post">E-post</label>
 <input type="email" id="E-post" required>
-<p class=""error-message hidden" id="email-error>Skriv en korrekt email"</p>
-</div>
-<div>
+</p>
+<p class="error-message hidden" id="email-error>Skriv en korrekt email"</p>
+</p>
+<p>
 <label for="Date">Datum</label>
 <input type="date" id="Datum" required>
-</div>
-<div>
+</p>
+<p>
 <label for="Tid">Tid</label>
 <input type="time" id="Tid" name="Tid" required>
-</div>
-<div>
+</p>
+<p>
 <label for="count">Antal personer</label>
 <input type="number" id="count" name="Antal personer" required>
-</div>
-<div>
+</p>
+<p>
 <label for="Meddelande">Meddelande (frivilligt)</label>
 <textarea id="description" name="Meddalande"></textarea>
-</div>
-<button type="submit">Skicka bokning</button>
-
 </p>
-
-
+<button class="button">Skicka bokning</button>
+</p>
+ </form>
+            <p class="confirmation hidden" id="confirmation"></p>
+    </main>
 </form>
 
 
 <h2>Bra att veta</h2>
-<p>
-    <ul>
-        <li>  Bordet hålls i 15 minuter efter bokad tid.</li>
-        <li> Vi har barnstolar och plats för barnvagn.</li>
-        <li> Hundar är välkomna på uteserveringen.</li>
-    </ul>
-</p>
+<p>Bordet hålls i 15 minuter efter bokad tid.</p>
+<p>Vi har barnstolar och plats för barnvagn.</p>
+<p>XHundar är välkomna på uteserveringen.</p>
 
-footer> 
+<footer>
+      <div>
+        <h2>Hitta hit</h2>
+        <p>Hörngatan 12, 118 65 Stockholm.</p>
+        <p>Två minuter från Mariatorgets tunnelbana.</p>
+        <p>© Kafé Hörnet 2026</p>
+      </div>
+      <div>
+        <h2>Öppettider</h2>
+        <p>Måndag–fredag 07.30–18.00.</p>
+        <p>Lördag–söndag 09.00–17.00.</p>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <p>hej@kafehornet.example</p>
+        <p>08-123 456 78</p>
+      </div>
+    </footer>
 
-    <section> Hitta hit Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorgets tunnelbana.</section>
-    <section> Öppettider Måndag–fredag 07.30–18.00. Lördag–söndag 09.00–17.00.</section>
-        <section> Kontakt hej@kafehornet.example · 08-123 456 78 © Kafé Hörnet 2026</section>
-
-
-       
-</main>
-
-<script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
 

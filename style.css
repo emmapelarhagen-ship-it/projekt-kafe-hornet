@@ -144,6 +144,7 @@ img {
 .menu-card {
   flex-direction: column;
   border-bottom: 2px solid #e6dccf;
+  
 }
 
 .menu-card p {
