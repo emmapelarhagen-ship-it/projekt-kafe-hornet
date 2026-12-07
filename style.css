@@ -144,7 +144,6 @@ img {
 .menu-card {
   flex-direction: column;
   border-bottom: 2px solid #e6dccf;
-  
 }
 
 .menu-card p {
@@ -179,6 +178,27 @@ img {
 .hero {
   flex: 1;
   justify-content: space-around;
+}
+.bookingcolumns {
+  display: flex;
+  gap: 20px;
+}
+
+.bookingcolumn1 {
+  flex: 1;
+  flex-direction: column;
+  background-color: ##fbf7f2;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  padding: 8px 24px;
+}
+.bookingcolumn2 {
+  width: 300px;
+  height: fit-content;
+  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  padding: 8px 24px;
 }
 
 .favorites {
@@ -245,6 +265,22 @@ img {
   padding: 12px 24px;
 }
 
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  border: 1px solid #c9d1da;
+  border-radius: 4px;
+}
 footer {
   display: flex;
   justify-content: center;

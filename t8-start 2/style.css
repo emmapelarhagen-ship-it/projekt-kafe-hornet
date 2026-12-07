@@ -1,0 +1,164 @@
+/* Fyrmuseet i Hamnviken
+   Paletten:
+   #1d3a52 mörkblå (text, sidhuvud, sidfot)
+   #3a7ca5 havsblå (länkar)
+   #e8f3fa ljusblå (sidans bakgrund)
+   #c0392b fyrröd (knappen)
+   #ffffff vit (korten) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1d3a52;
+  background-color: #e8f3fa;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  margin-top: 0;
+  font-size: 1.125rem;
+}
+
+a {
+  color: #3a7ca5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  color: #ffffff;
+  background-color: #1d3a52;
+}
+
+.menu-button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  color: #1d3a52;
+  background-color: #ffffff;
+  border: 0;
+  border-radius: 4px;
+}
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+.open {
+  display: block;
+}
+
+nav a {
+  display: block;
+  padding: 8px 12px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #3a7ca5;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.card-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #3a7ca5;
+  border-radius: 8px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: #c0392b;
+  border-radius: 4px;
+}
+
+.button:hover {
+  background-color: #1d3a52;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px 24px;
+  color: #ffffff;
+  background-color: #1d3a52;
+}
+
+footer h2 {
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
+footer div {
+  flex: 1;
+}
+
+@media (min-width: 700px) {
+  header,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav a {
+    display: inline-block;
+  }
+}
