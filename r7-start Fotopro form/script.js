@@ -1,6 +1,11 @@
 // Anmälan: kontrollera fälten innan anmälan skickas
 const form = document.querySelector("#signup-form");
 
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  console.log("Anmälan skickad");
+});
+
 if (form) {
   const nameInput = document.querySelector("#name");
   const emailInput = document.querySelector("#email");
@@ -10,8 +15,7 @@ if (form) {
   const countError = document.querySelector("#count-error");
   const confirmation = document.querySelector("#confirmation");
 
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
+  
 
     if (nameInput.value.trim() === "") {
       nameError.classList.remove("hidden");

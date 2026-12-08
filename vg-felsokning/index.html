@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cykelköket Navet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p class="site-name">Navet</p>
+      <button class="menu-button" aria-expanded="false">Meny</button>
+      <nav>
+        <a href="#about">Om verkstaden</a>
+        <a href="#tools">Verktyg</a>
+        <a href="#booking">Boka tid</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Cykelköket Navet</h1>
+      <section id="about">
+        <h2>Laga din cykel själv</h2>
+        <img
+          src="images/workshop.svg"
+          alt="En cykel i ett mekställ framför en vägg med verktyg"
+        />
+        <p>
+          Navet är en verkstad där du lagar din egen cykel. Vi har fyra
+          mekställ, verktyg till det mesta och volontärer som visar hur man gör.
+          Verkstaden ligger i källaren på Smedjegatan 4 och är öppen tisdagar
+          och torsdagar klockan 17–20.
+        </p>
+      </section>
+      <section id="tools">
+        <h2>Vad finns i verkstaden?</h2>
+        <p>Du behöver inte ta med något annat än cykeln.</p>
+        <button class="tools-button">Visa verktygen</button>
+        <p class="tools-list hidden">
+          Här finns däckavtagare, lagningslådor, kedjebrytare, ekernycklar,
+          konnycklar, pumpar och olja. Slangar och bromsklossar säljer vi till
+          självkostnadspris.
+        </p>
+      </section>
+      <section id="booking">
+        <h2>Boka ett mekställ</h2>
+        <p>Du kan boka ett mekställ i en, två eller tre timmar.</p>
+        <form id="booking-form" novalidate>
+          <p>
+            <label for="name">Namn</label>
+            <input type="text" id="name" />
+          </p>
+          <p class="error-message hidden" id="name-error">Skriv ditt namn.</p>
+          <p>
+            <label for="email">E-post</label>
+            <input type="email" id="email" />
+          </p>
+          <p class="error-message hidden" id="email-error">
+            Skriv en e-postadress med @.
+          </p>
+          <p>
+            <label for="hours">Hur många timmar vill du boka?</label>
+            <input type="number" id="hours" />
+          </p>
+          <p class="error-message hidden" id="hours-error">
+            Du kan boka en, två eller tre timmar.
+          </p>
+          <p>
+            <button class="submit-button">Boka mekställ</button>
+          </p>
+        </form>
+        <p class="confirmation hidden" id="confirmation"></p>
+      </section>
+    </main>
+    <footer>
+      <p>Cykelköket Navet · Smedjegatan 4</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

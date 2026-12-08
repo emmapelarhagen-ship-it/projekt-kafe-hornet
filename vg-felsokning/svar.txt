@@ -1,0 +1,35 @@
+Svar · VG-felsökning, Cykelköket Navet
+
+Namn:
+
+Skriv efter varje kolon. Var = fil och rad. Vad = vad som var fel och hur du
+rättade det. Varför = varför det är fel: vad gör webbläsaren med den felaktiga
+koden, och varför löser din ändring det?
+
+Felen får stå i vilken ordning du vill. Hittar du inte alla lämnar du de
+blocken tomma.
+
+Fel 1
+Var:
+Vad:
+Varför:
+
+Fel 2
+Var:
+Vad:
+Varför:
+
+Fel 3
+Var:
+Vad:
+Varför:
+
+Fel 4
+Var:
+Vad:
+Varför:
+
+Fel 5
+Var:
+Vad:
+Varför:
