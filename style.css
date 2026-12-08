@@ -59,10 +59,9 @@ header {
   border-radius: 4px;
 }
 
-nav {
-  display: none;
-  width: 100%;
-}
+
+
+
 
 .open {
   display: block;
@@ -116,8 +115,17 @@ img {
   display: flex;
   gap: 24px;
 }
+
+
+
+
 .menu-card {
-  flex-direction: column;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6dccf;
   border-bottom: 2px solid #e6dccf;
 }
 
@@ -128,6 +136,7 @@ img {
 .price {
   color: #b5502b;
   font-weight: bold;
+  
 }
 
 .öppets {
@@ -138,7 +147,7 @@ img {
 
 .öppet {
   flex: 1;
-  background-color: #ffffff;
+  background-color: #f1e8dc;
   border: 1px solid #e6dccf;
   border-radius: 12px;
   padding: 8px 24px;
@@ -202,6 +211,14 @@ img {
   object-fit: cover;
 }
 
+.vegan {
+   display: inline-block;
+  background-color: #5E7F5A;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+}
+
 .button {
   display: inline-block;
   background-color: #b5502b;
@@ -220,6 +237,7 @@ img {
   text-decoration: none;
   border-radius: 8px;
   font-size: 16px;
+  align-self: flex-start;.
 }
 
 .knapp:hover {
@@ -305,14 +323,24 @@ footer p {
     display: none;
   }
 
+  
+
   nav {
-    display: block;
+    display: none;
+     display: block;
     width: auto;
   }
 
   nav a {
+    color:  
+    text-decoration: none;
     display: inline-block;
   }
+
+  nav a:hover {
+  text-decoration: underline;
+  color: #8F3E20;
+}
 }
 
 .error-message {
