@@ -72,13 +72,20 @@ form.addEventListener("submit", function (event) {
     countError.classList.add("hidden");
   }
 
+  // Bekräftelse när alla fält är ifyllda
+
   if (allOk) {
     confirmation.textContent =
       "Tack " +
       nameInput.value.trim() +
-      "! Vi har tagit emot din bokning: " +
-      emailInput.value +
+      "! Vi har tagit emot din bokning för " +
+      countInput.value +
+      " personer den " +
+      dateInput.value +
+      " kl. " +
+      timeInput.value +
       ".";
+
     confirmation.classList.remove("hidden");
   } else {
     confirmation.classList.add("hidden");

@@ -60,9 +60,6 @@ header {
 }
 
 
-
-
-
 .open {
   display: block;
 }
@@ -115,9 +112,6 @@ img {
   display: flex;
   gap: 24px;
 }
-
-
-
 
 .menu-card {
   display: flex;
@@ -293,8 +287,8 @@ textarea {
   .confirmation {
   max-width: 36rem;
   padding: 16px 24px;
-  background-color: #ffffff;
-  border: 2px solid #1f4e79;
+  background-color: #afc7ad;
+  border: 2px solid #5E7F5A;
   border-radius: 8px;
 }
 
@@ -333,23 +327,20 @@ footer p {
   }
 
   
-
   nav {
-    display: none;
-     display: block;
+     display: block;  
     width: auto;
   }
 
-  nav a {
-    color:  
-    text-decoration: none;
-    display: inline-block;
+  nav a:hoover{
+    color: #8F3E20;
+  text-decoration: underline;
   }
 
-  nav a:hover {
-  text-decoration: underline;
-  color: #8F3E20;
-}
+ nav a {
+  color: #B5502B;
+  text-decoration: none;
+  display: inline-block;
 }
 
 .error-message {
