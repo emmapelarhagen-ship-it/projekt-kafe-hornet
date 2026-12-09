@@ -26,7 +26,7 @@ camelCase backgroundColor
 body {
   background-color: #fbf7f2;
   color: #2b2118;
-  font-family: system-ui, helvetica, arial, sanseriff;
+  font-family: system-ui, helvetica, arial, sans-serif;
   line-height: 1.6;
 
   margin: 0;
@@ -59,14 +59,15 @@ header {
   border-radius: 4px;
 }
 
-
-.open {
-  display: block;
+nav.open {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 h1,
 h2 {
-  font-family: Georgia, serif, sanseriff;
+  font-family: Georgia, serif, sans-serif;
 }
 
 a {
@@ -120,7 +121,6 @@ img {
   gap: 20px;
   padding: 12px 0;
   border-bottom: 1px solid #e6dccf;
-  border-bottom: 2px solid #e6dccf;
 }
 
 .menu-card p {
@@ -130,7 +130,6 @@ img {
 .price {
   color: #b5502b;
   font-weight: bold;
-  
 }
 
 .öppets {
@@ -201,13 +200,13 @@ img {
 
 .favorite img {
   width: 100%;
-  height: 150px;
+  height: 150 px;
   object-fit: cover;
 }
 
 .vegan {
-   display: inline-block;
-  background-color: #5E7F5A;
+  display: inline-block;
+  background-color: #5e7f5a;
   color: white;
   padding: 2px 8px;
   border-radius: 8px;
@@ -282,13 +281,13 @@ textarea {
   font-size: 1rem;
   border: 1px solid #c9d1da;
   border-radius: 4px;
-  }
+}
 
-  .confirmation {
+.confirmation {
   max-width: 36rem;
   padding: 16px 24px;
   background-color: #afc7ad;
-  border: 2px solid #5E7F5A;
+  border: 2px solid #5e7f5a;
   border-radius: 8px;
 }
 
@@ -312,6 +311,19 @@ footer p {
   line-height: 1.4;
 }
 
+nav {
+  display: none;
+  gap: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+.error-message {
+  color: #a80f0f;
+  font-weight: bold;
+}
 @media (min-width: 700px) {
   header,
   .card-row,
@@ -326,28 +338,19 @@ footer p {
     display: none;
   }
 
-  
   nav {
-     display: block;  
-    width: auto;
+    display: flex;
+    gap: 15 px;
   }
 
-  nav a:hoover{
-    color: #8F3E20;
-  text-decoration: underline;
+  nav a:hover {
+    color: #8f3e20;
+    text-decoration: underline;
   }
 
- nav a {
-  color: #B5502B;
-  text-decoration: none;
-  display: inline-block;
-}
-
-.error-message {
-  color: #a80f0f;
-  font-weight: bold;
-}
-
-.hidden {
-  display: none;
+  nav a {
+    color: #100501;
+    text-decoration: none;
+    display: inline-block;
+  }
 }

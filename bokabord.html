@@ -2,7 +2,7 @@
 <html lang="sv">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />    
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kafé Hörnet</title>
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -10,77 +10,81 @@
   <body>
     <header>
       <h1>Kafé Hörnet</h1>
-<button class="menu-button" aria-expanded="false">Meny</button>      <nav>
-        <a href="index.html"><strong>Start</strong></a>
-        <a href="meny.html"><strong>Meny</strong></a>
-        <a href="bokabord.html"><strong>Boka bord</strong></a>
+      <button class="menu-button" aria-expanded="false">Meny</button>
+      <nav>
+        <a href="index.html">Start</a>
+        <a href="meny.html">Meny</a>
+        <a href="bokabord.html">Boka bord</a>
       </nav>
     </header>
 
-
     <main>
-   
-  <h2>Boka bord</h2>
-  <p>Fyll i formuläret så bekräftar vi via e-post inom en timme under öppettid. Sällskap över 8 personer: ring oss.</p>
+      <h2>Boka bord</h2>
+      <p>
+        Fyll i formuläret så bekräftar vi via e-post inom en timme under
+        öppettid. <br />
+        Sällskap över 8 personer: ring oss.
+      </p>
 
-  
-  <section class="bookingcolumns">
+      <section class="bookingcolumns">
         <div class="bookingcolumn1">
-      <form id="signup-form" novalidate>
-           
-<p> 
-<label for="name">Namn</label>
-<input type="text" id="name" required/> 
-<p class="error-message hidden" id="name-error">Skriv ditt namn </p>
-<p> 
-<label for="email">E-post</label>
-<input type="email" id="email" required/>
-<p class="error-message hidden" id="email-error">Skriv en korrekt email med @</p>
-<p>
-<label for="Date">Datum</label>
-<input type="date" id="Datum" required>
-<p class="error-message hidden" id="date-error">
-  Välj ett datum.
-</p>
-</p>
-<p>
-<label for="Tid">Tid</label>
-<input type="time" id="Tid" name="Tid" required>
-<p class="error-message hidden" id="time-error">
-  Välj en tid.
-</p>
-</p>
-<p>
-<label for="count">Antal personer</label>
-<input type="number" id="count" name="Antal personer" required>
-        <p class="error-message hidden" id="count-error">Skriv antal personer.</p>
-<p>
-<label for="Meddelande">Meddelande (frivilligt)</label>
-<textarea id="description" name="Meddalande"></textarea>
-</p>
-<button class="button" type="submit">Skicka bokning</button>
-   <p class="confirmation hidden" id="confirmation"></p>
-</p>
-</form>
- 
-</div>
+          <form id="signup-form" novalidate>
+            <p>
+              <label for="name">Namn</label>
+              <input type="text" id="name" required />
+            </p>
 
-<section class="bookingcolumns">
+            <p class="error-message hidden" id="name-error">Skriv ditt namn.</p>
+            <p>
+              <label for="email">E-post</label>
+              <input type="email" id="email" required />
+            </p>
+
+            <p class="error-message hidden" id="email-error">
+              Skriv en korrekt email med @.
+            </p>
+            <p>
+              <label for="Datum">Datum</label>
+              <input type="date" id="Datum" required />
+            </p>
+
+            <p class="error-message hidden" id="date-error">Välj ett datum.</p>
+            <p>
+              <label for="Tid">Tid</label>
+              <input type="time" id="Tid" name="Tid" required />
+            </p>
+
+            <p class="error-message hidden" id="time-error">Välj en tid.</p>
+            <p>
+              <label for="count">Antal personer</label>
+              <input type="number" id="count" name="Antal personer" required />
+            </p>
+
+            <p class="error-message hidden" id="count-error">
+              Skriv antal personer.
+            </p>
+            <p>
+              <label for="description">Meddelande (frivilligt)</label>
+              <textarea id="description" name="Meddelande"></textarea>
+            </p>
+            <button class="button" type="submit">Skicka bokning</button>
+            <p class="confirmation hidden" id="confirmation"></p>
+          </form>
+        </div>
+
         <div class="bookingcolumn2">
           <h2>Bra att veta</h2>
-<p>
-  <ul>
-    <li> Bordet hålls i 15 minuter efter bokad tid. </li>
-    <li> Vi har barnstolar och plats för barnvagn. </li>
-    <li> Hundar är välkomna på uteserveringen.</li>
 
-  </ul>
-</div>
- </main>
-</form>
+          <ul>
+            <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+            <li>Vi har barnstolar och plats för barnvagn.</li>
+            <li>Hundar är välkomna på uteserveringen.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
 
-
-<footer>
+    <footer>
       <div>
         <h2>Hitta hit</h2>
         <p>Hörngatan 12, 118 65 Stockholm.</p>
@@ -94,7 +98,7 @@
       </div>
       <div>
         <h2>Kontakt</h2>
-        <p>hej@kafehornet.example</p>
+        <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
         <p>08-123 456 78</p>
       </div>
     </footer>
@@ -102,4 +106,3 @@
     <script src="script.js"></script>
   </body>
 </html>
-
