@@ -15,10 +15,15 @@ const form = document.querySelector("#signup-form");
 const nameInput = document.querySelector("#name");
 const emailInput = document.querySelector("#email");
 const countInput = document.querySelector("#count");
+const dateInput = document.querySelector("#Datum");
+const timeInput = document.querySelector("#Tid");
 
 const nameError = document.querySelector("#name-error");
 const emailError = document.querySelector("#email-error");
 const countError = document.querySelector("#count-error");
+const dateError = document.querySelector("#date-error");
+const timeError = document.querySelector("#time-error");
+const confirmation = document.querySelector("#confirmation");
 
 // Allt är rätt tills en kontroll hittar ett fel
 
@@ -41,5 +46,41 @@ form.addEventListener("submit", function (event) {
   } else {
     emailError.classList.remove("hidden");
     allOk = false;
+  }
+
+  // Kontrollera datum
+  if (dateInput.value === "") {
+    dateError.classList.remove("hidden");
+    allOk = false;
+  } else {
+    dateError.classList.add("hidden");
+  }
+
+  // Kontrollera klockslag
+  if (timeInput.value === "") {
+    timeError.classList.remove("hidden");
+    allOk = false;
+  } else {
+    timeError.classList.add("hidden");
+  }
+
+  // Kontrollera antal personer
+  if (countInput.value === "") {
+    countError.classList.remove("hidden");
+    allOk = false;
+  } else {
+    countError.classList.add("hidden");
+  }
+
+  if (allOk) {
+    confirmation.textContent =
+      "Tack " +
+      nameInput.value.trim() +
+      "! Vi har tagit emot din bokning: " +
+      emailInput.value +
+      ".";
+    confirmation.classList.remove("hidden");
+  } else {
+    confirmation.classList.add("hidden");
   }
 });
