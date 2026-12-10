@@ -27,67 +27,69 @@ const confirmation = document.querySelector("#confirmation");
 
 // Allt är rätt tills en kontroll hittar ett fel
 
-form.addEventListener("submit", function (event) {
-  event.preventDefault();
+if (form) {
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-  let allOk = true;
+    let allOk = true;
 
-  // Namnet får inte vara tomt
-  if (nameInput.value.trim() === "") {
-    nameError.classList.remove("hidden");
-    allOk = false;
-  } else {
-    nameError.classList.add("hidden");
-  }
+    // Namnet får inte vara tomt
+    if (nameInput.value.trim() === "") {
+      nameError.classList.remove("hidden");
+      allOk = false;
+    } else {
+      nameError.classList.add("hidden");
+    }
 
-  // E-postadressen måste innehålla ett @
-  if (emailInput.value.includes("@")) {
-    emailError.classList.add("hidden");
-  } else {
-    emailError.classList.remove("hidden");
-    allOk = false;
-  }
+    // E-postadressen måste innehålla ett @
+    if (emailInput.value.includes("@")) {
+      emailError.classList.add("hidden");
+    } else {
+      emailError.classList.remove("hidden");
+      allOk = false;
+    }
 
-  // Kontrollera datum
-  if (dateInput.value === "") {
-    dateError.classList.remove("hidden");
-    allOk = false;
-  } else {
-    dateError.classList.add("hidden");
-  }
+    // Kontrollera datum
+    if (dateInput.value === "") {
+      dateError.classList.remove("hidden");
+      allOk = false;
+    } else {
+      dateError.classList.add("hidden");
+    }
 
-  // Kontrollera klockslag
-  if (timeInput.value === "") {
-    timeError.classList.remove("hidden");
-    allOk = false;
-  } else {
-    timeError.classList.add("hidden");
-  }
+    // Kontrollera klockslag
+    if (timeInput.value === "") {
+      timeError.classList.remove("hidden");
+      allOk = false;
+    } else {
+      timeError.classList.add("hidden");
+    }
 
-  // Kontrollera antal personer
-  if (countInput.value === "") {
-    countError.classList.remove("hidden");
-    allOk = false;
-  } else {
-    countError.classList.add("hidden");
-  }
+    // Kontrollera antal personer
+    if (countInput.value === "") {
+      countError.classList.remove("hidden");
+      allOk = false;
+    } else {
+      countError.classList.add("hidden");
+    }
 
-  // Bekräftelse när alla fält är ifyllda
+    // Bekräftelse när alla fält är ifyllda
 
-  if (allOk) {
-    confirmation.textContent =
-      "Tack " +
-      nameInput.value.trim() +
-      "! Vi har tagit emot din bokning för " +
-      countInput.value +
-      " personer den " +
-      dateInput.value +
-      " kl. " +
-      timeInput.value +
-      ".";
+    if (allOk) {
+      confirmation.textContent =
+        "Tack " +
+        nameInput.value.trim() +
+        "! Vi har tagit emot din bokning för " +
+        countInput.value +
+        " personer den " +
+        dateInput.value +
+        " kl. " +
+        timeInput.value +
+        ".";
 
-    confirmation.classList.remove("hidden");
-  } else {
-    confirmation.classList.add("hidden");
-  }
-});
+      confirmation.classList.remove("hidden");
+    } else {
+      confirmation.classList.add("hidden");
+    }
+  });
+}
